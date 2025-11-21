@@ -1,0 +1,12 @@
+# Environment variables
+.env
+
+# Backup files
+restore_this/
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
