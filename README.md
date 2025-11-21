@@ -67,10 +67,10 @@ You should see version information for both commands.
 4. **Configure your `.env` file** with your MongoDB connection strings:
    ```bash
    # Production database (for backups)
-   MONGO_URI_BACKUP="mongodb+srv://username:password@production-cluster.mongodb.net"
+   MONGO_URI_BACKUP="mongodb+srv://YOUR_USERNAME:YOUR_PASSWORD@production-cluster.mongodb.net"
 
    # Test database (for restores)
-   MONGO_URI_RESTORE="mongodb+srv://username:password@test-cluster.mongodb.net"
+   MONGO_URI_RESTORE="mongodb+srv://YOUR_USERNAME:YOUR_PASSWORD@test-cluster.mongodb.net"
 
    # Database names to backup/restore (space-separated)
    DATABASES="sauced DQS"
@@ -86,8 +86,8 @@ You should see version information for both commands.
 
 | Variable | Description | Example |
 |----------|-------------|---------|
-| `MONGO_URI_BACKUP` | Production MongoDB connection string (where backups are taken from) | `mongodb+srv://user:pass@prod.mongodb.net` |
-| `MONGO_URI_RESTORE` | Test MongoDB connection string (where backups are restored to) | `mongodb+srv://user:pass@test.mongodb.net` |
+| `MONGO_URI_BACKUP` | Production MongoDB connection string (where backups are taken from) | `mongodb+srv://YOUR_USER:YOUR_PASS@prod.mongodb.net` |
+| `MONGO_URI_RESTORE` | Test MongoDB connection string (where backups are restored to) | `mongodb+srv://YOUR_USER:YOUR_PASS@test.mongodb.net` |
 | `DATABASES` | Space-separated list of database names to backup/restore | `"sauced DQS otherdb"` |
 | `DROP_ON_RESTORE` | Boolean toggle for restore behavior | `"true"` or `"false"` |
 
